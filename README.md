@@ -2,7 +2,7 @@
 
 **Stack:** Python, ARIMA, Prophet, XGBoost, Pandas, Matplotlib  
 **Domain:** Retail Supply Chain, Demand Planning  
-**Dataset:** Walmart Store Sales Forecasting (Kaggle) — 45 stores, 99 departments, 421,570 weekly records
+**Dataset:** Walmart Store Sales Forecasting (Kaggle) - 45 stores, 99 departments, 421,570 weekly records
 
 ---
 
